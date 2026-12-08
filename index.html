@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Google Arama Motoru (SEO) Etiketleri -->
+    <title>Yalova Motosiklet Gezginleri | Resmi Tanıtım Sayfası</title>
+    <meta name="description" content="Yalova Motosiklet Gezginleri; Yalova ve Marmara bölgesinde güvenli grup sürüşleri, doğa gezileri, kamp ve motosiklet etkinlikleri düzenleyen dostluk topluluğudur.">
+    <meta name="keywords" content="Yalova motosiklet grubu, Yalova motor gezileri, Yalova Motosiklet Gezginleri, Yalova enduro touring, Yalova motosiklet kulübü">
+    <meta name="author" content="Yalova Motosiklet Gezginleri">
+    <meta name="robots" content="index, follow">
+
+    <!-- Sosyal Medya Paylaşım Önizlemesi (Open Graph) -->
+    <meta property="og:title" content="Yalova Motosiklet Gezginleri">
+    <meta property="og:description" content="Yolun ruhunu birlikte yaşıyoruz. Yalova merkezli motosiklet ve doğa tutkunları topluluğu.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yalovamotosikletgezginleri.github.io">
+    <meta property="og:image" content="logo.png">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-dark: #0b0d11;
+            --bg-alt: #10131a;
+            --bg-card: #14171f;
+            --accent: #f57c00;
+            --accent-glow: #ff9100;
+            --whatsapp: #25D366;
+            --whatsapp-hover: #1ebe5d;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --border-color: #222733;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, .logo-text {
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        /* Üst Menü (Navbar) */
+        header {
+            background-color: rgba(11, 13, 17, 0.96);
+            backdrop-filter: blur(8px);
+            padding: 12px 6%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border-color);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--text-main);
+        }
+
+        .brand img {
+            height: 48px;
+            width: 48px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--accent);
+            box-shadow: 0 0 10px rgba(245, 124, 0, 0.3);
+        }
+
+        .logo-text {
+            font-weight: 800;
+            font-size: 1.15rem;
+            letter-spacing: 0.5px;
+            line-height: 1.2;
+        }
+
+        .logo-text span {
+            color: var(--accent);
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        nav a {
+            color: var(--text-main);
+            text-decoration: none;
+            margin-left: 24px;
+            font-size: 0.92rem;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        /* Giriş Alanı (Hero) */
+        .hero {
+            min-height: 95vh;
+            background: linear-gradient(rgba(11, 13, 17, 0.82), rgba(11, 13, 17, 0.95)), 
+                        url('https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 130px 24px 60px;
+        }
+
+        .hero-logo {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--accent);
+            box-shadow: 0 0 25px rgba(245, 124, 0, 0.4);
+            margin-bottom: 25px;
+            animation: pulse 3s infinite alternate;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 20px rgba(245, 124, 0, 0.3); }
+            100% { transform: scale(1.03); box-shadow: 0 0 30px rgba(245, 124, 0, 0.5); }
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 18px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            max-width: 900px;
+        }
+
+        .hero h1 span {
+            color: var(--accent);
+        }
+
+        .hero p {
+            max-width: 680px;
+            font-size: 1.15rem;
+            color: var(--text-muted);
+            margin-bottom: 35px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--accent);
+            color: #fff;
+            padding: 14px 32px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 700;
+            font-family: 'Montserrat', sans-serif;
+            transition: background 0.3s, transform 0.2s, opacity 0.3s;
+            box-shadow: 0 4px 12px rgba(245, 124, 0, 0.25);
+        }
+
+        .btn:hover {
+            background-color: var(--accent-glow);
+            transform: translateY(-2px);
+        }
+
+        .btn-whatsapp-hero {
+            background-color: var(--whatsapp);
+            color: #0b0d11;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.25);
+        }
+
+        .btn-whatsapp-hero:hover {
+            background-color: var(--whatsapp-hover);
+        }
+
+        .btn-instagram-hero {
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            color: #fff;
+            box-shadow: 0 4px 12px rgba(220, 39, 67, 0.25);
+        }
+
+        .btn-instagram-hero:hover {
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            opacity: 0.92;
+        }
+
+        /* Bölümler */
+        section {
+            padding: 85px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .section-title span {
+            color: var(--accent);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto 50px;
+            font-size: 1.05rem;
+        }
+
+        /* Kart Yapısı */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background-color: var(--bg-card);
+            padding: 35px 30px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+            box-shadow: 0 8px 25px rgba(245, 124, 0, 0.1);
+        }
+
+        .card h3 {
+            color: var(--accent);
+            margin-bottom: 14px;
+            font-size: 1.3rem;
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Kurallar ve Katılım */
+        .rules-box {
+            background-color: var(--bg-card);
+            border-left: 4px solid var(--accent);
+            padding: 35px;
+            border-radius: 8px;
+            max-width: 850px;
+            margin: 0 auto;
+            border-top: 1px solid var(--border-color);
+            border-right: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .rules-box ul {
+            list-style: none;
+            margin-top: 15px;
+        }
+
+        .rules-box li {
+            margin-bottom: 14px;
+            padding-left: 26px;
+            position: relative;
+            color: var(--text-muted);
+            font-size: 1rem;
+        }
+
+        .rules-box li::before {
+            content: "▸";
+            color: var(--accent);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        /* Alt Bilgi (Footer) */
+        footer {
+            background-color: #07080b;
+            text-align: center;
+            padding: 60px 20px 90px;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .footer-logo {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--accent);
+            margin-bottom: 20px;
+        }
+
+        .social-links {
+            margin-bottom: 28px;
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .social-btn {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 700;
+            font-family: 'Montserrat', sans-serif;
+            padding: 14px 28px;
+            border-radius: 8px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: transform 0.2s, opacity 0.3s;
+        }
+
+        .social-btn:hover {
+            transform: translateY(-2px);
+            opacity: 0.92;
+        }
+
+        .btn-ig {
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            box-shadow: 0 4px 12px rgba(220, 39, 67, 0.25);
+        }
+
+        .btn-wa {
+            background-color: var(--whatsapp);
+            color: #0b0d11;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.25);
+        }
+
+        footer p {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        /* Sağ Alt Sabit WhatsApp Butonu */
+        .floating-wa {
+            position: fixed;
+            bottom: 22px;
+            right: 22px;
+            background-color: var(--whatsapp);
+            color: #0b0d11;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 0.9rem;
+            padding: 13px 22px;
+            border-radius: 50px;
+            text-decoration: none;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+            z-index: 1001;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: transform 0.2s, background 0.3s;
+        }
+
+        .floating-wa:hover {
+            background-color: var(--whatsapp-hover);
+            transform: scale(1.04);
+        }
+
+        /* Mobil Uyum */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.1rem; }
+            .hero-logo { width: 110px; height: 110px; }
+            nav { display: none; }
+            section { padding: 60px 6%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="brand">
+            <img src="logo.png" alt="Yalova Motosiklet Gezginleri Logo" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2248%22 fill=%22%2314171f%22 stroke=%22%23f57c00%22 stroke-width=%224%22/><text x=%2250%22 y=%2258%22 font-family=%22Arial%22 font-weight=%22bold%22 font-size=%2228%22 fill=%22%23f57c00%22 text-anchor=%22middle%22>YMG</text></svg>';">
+            <div class="logo-text">YALOVA <span>Motosiklet Gezginleri</span></div>
+        </a>
+        <nav>
+            <a href="#hakkimizda">Hakkımızda</a>
+            <a href="#kurallar">Sürüş İlkeleri</a>
+            <a href="#iletisim">Katılım</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <img src="logo.png" alt="Yalova Motosiklet Gezginleri Logo" class="hero-logo" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2248%22 fill=%22%2314171f%22 stroke=%22%23f57c00%22 stroke-width=%224%22/><text x=%2250%22 y=%2258%22 font-family=%22Arial%22 font-weight=%22bold%22 font-size=%2228%22 fill=%22%23f57c00%22 text-anchor=%22middle%22>YMG</text></svg>';">
+        <h1>Yolun Ruhunu <span>Birlikte</span> Yaşıyoruz</h1>
+        <p>Yalova merkezli motosiklet tutkunları olarak; doğayla iç içe güvenli sürüşler, hafta sonu keşif gezileri ve dostluk dolu kamp buluşmaları düzenliyoruz.</p>
+        <div class="hero-buttons">
+            <a href="https://chat.whatsapp.com/LTdgy2Gyj3eB6eDeAF6xTt" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-hero">WhatsApp Grubuna Katıl</a>
+            <a href="https://www.instagram.com/yalovamotosikletgezginleri/" target="_blank" rel="noopener noreferrer" class="btn btn-instagram-hero">Instagram'da Bizi Takip Et</a>
+        </div>
+    </div>
+
+    <section id="hakkimizda">
+        <h2 class="section-title">Biz <span>Kimiz?</span></h2>
+        <p class="section-subtitle">Hız ve gösterişten uzak, doğaya saygılı ve güvenli grup sürüşünü benimseyen bir motosiklet topluluğuyuz.</p>
+        
+        <div class="grid">
+            <div class="card">
+                <h3>Güvenli Grup Sürüşü</h3>
+                <p>Fermuar düzeni, öncü-artçı disiplini ve tam koruyucu ekipman bilinciyle her seviyeden sürücüye güvenli bir yol arkadaşlığı sunuyoruz.</p>
+            </div>
+            <div class="card">
+                <h3>Doğa ve Kamp Kültürü</h3>
+                <p>Gürültülü mekanlar yerine gölet kenarlarını, yaylaları ve sakin doğa rotalarını tercih ediyor; kamp ve mangal buluşmalarıyla bağlarımızı güçlendiriyoruz.</p>
+            </div>
+            <div class="card">
+                <h3>Marka ve Tarz Bağımsız</h3>
+                <p>Enduro, touring, naked veya scooter fark etmeksizin; trafik kurallarına ve grup disiplinine uyan tüm motosiklet dostlarına kapımız açık.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="kurallar" style="background-color: var(--bg-alt);">
+        <h2 class="section-title">Grup Sürüş <span>İlkelerimiz</span></h2>
+        <p class="section-subtitle">Her sürüşümüzün keyifli ve sorunsuz tamamlanması için ortak kurallarımız.</p>
+
+        <div class="rules-box">
+            <ul>
+                <li><strong>Tam Ekipman Zorunluluğu:</strong> Kask, mont, eldiven ve korumalı ekipman olmadan grup sürüşlerine katılım kabul edilmez.</li>
+                <li><strong>Sürüş Disiplini:</strong> Öncü ve artçı uyarılarına uyulur; grup içinde tehlikeli sollama veya akrobasi hareketleri yapılmaz.</li>
+                <li><strong>Tam Depo Başlangıç:</strong> Sürüş saatinden önce yakıt ve lastik basıncı kontrolleri tamamlanmış şekilde buluşma noktasında olunur.</li>
+                <li><strong>Doğaya Saygı:</strong> Mola ve kamp alanlarında çevre temizliğine azami özen gösterilir.</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer id="iletisim">
+        <img src="logo.png" alt="Yalova Motosiklet Gezginleri Logo" class="footer-logo" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2248%22 fill=%22%2314171f%22 stroke=%22%23f57c00%22 stroke-width=%224%22/><text x=%2250%22 y=%2258%22 font-family=%22Arial%22 font-weight=%22bold%22 font-size=%2228%22 fill=%22%23f57c00%22 text-anchor=%22middle%22>YMG</text></svg>';">
+        <h2 style="margin-bottom: 15px;">Sürüşlerimize Katılmak İster Misiniz?</h2>
+        <p style="margin-bottom: 25px; max-width: 550px; margin-left: auto; margin-right: auto;">Güncel sürüş duyurularımız için doğrudan WhatsApp grubumuza katılabilir veya Instagram hesabımızdan bize ulaşabilirsiniz.</p>
+        
+        <div class="social-links">
+            <a href="https://chat.whatsapp.com/LTdgy2Gyj3eB6eDeAF6xTt" target="_blank" rel="noopener noreferrer" class="social-btn btn-wa">
+                WhatsApp Grubuna Katıl
+            </a>
+            <a href="https://www.instagram.com/yalovamotosikletgezginleri/" target="_blank" rel="noopener noreferrer" class="social-btn btn-ig">
+                @yalovamotosikletgezginleri
+            </a>
+        </div>
+        
+        <p>© 2024 Yalova Motosiklet Gezginleri. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <a href="https://chat.whatsapp.com/LTdgy2Gyj3eB6eDeAF6xTt" target="_blank" rel="noopener noreferrer" class="floating-wa">
+        WhatsApp'a Katıl
+    </a>
+
+</body>
+</html>
